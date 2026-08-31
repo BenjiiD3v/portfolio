@@ -509,27 +509,27 @@ header {
 }
 
 .spring-boot img {
-  content: url("images/icons/spring-boot-icon.svg");
+  content: url("../images/icons/spring-boot-icon.svg");
 }
 
 .spring-boot:hover img {
-  content: url("images/icons/spring-boot-green-icon.svg");
+  content: url("../images/icons/spring-boot-green-icon.svg");
 }
 
 .spring-security img {
-  content: url("images/icons/spring-security-icon.png");
+  content: url("../images/icons/spring-security-icon.png");
 }
 
 .spring-security:hover img {
-  content: url("images/icons/spring-security-green-icon.png");
+  content: url("../images/icons/spring-security-green-icon.png");
 }
 
 .spring-data img {
-  content: url("images/icons/spring-data-icon.svg");
+  content: url("../images/icons/spring-data-icon.svg");
 }
 
 .spring-data:hover img {
-  content: url("images/icons/spring-data-green-icon.svg");
+  content: url("../images/icons/spring-data-green-icon.svg");
 }
 
 .skill-card i {
