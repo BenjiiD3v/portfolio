@@ -1,0 +1,486 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Benjamin Reyes Portfolio</title>
+
+    <link
+      rel="shortcut icon"
+      href="images/icons/title-icon.png"
+      type="image/x-icon"
+    />
+
+    <link rel="stylesheet" href="css/styles.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"
+    />
+  </head>
+
+  <body>
+    <header>
+      <div class="navbar">
+        <div class="navbar-logo">
+          <span class="status-dot"></span>
+          <span>benjii</span>
+          <span class="dev">.dev</span>
+        </div>
+
+        <nav id="navbar-menu">
+          <a href="#hero">~/home</a>
+          <a href="#skills">~/skills</a>
+          <a href="#projects">~/projects</a>
+          <a href="#contact">~/contact</a>
+        </nav>
+
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="navbar-menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Background -->
+    <div class="bg-layer bg-grid"></div>
+    <div class="bg-layer bg-dots-base"></div>
+    <div class="bg-layer bg-dots-torch"></div>
+    <div class="bg-layer bg-vignette"></div>
+
+    <main>
+      <!-- HERO -->
+      <section id="hero">
+        <div class="hero-text">
+          <div class="about-me">
+            <h1>
+              <span class="dollar-span">$ </span>hi, I'm
+              <span class="name-span">Benjamin</span
+              ><span class="typing-cursor"></span>
+            </h1>
+
+            <span class="role-span">
+              Java Backend Developer | Software Engineer | Argentina
+            </span>
+
+            <p>
+              I'm a Java Backend Developer focused on building clean, reliable
+              and maintainable applications with Java and Spring Boot. I enjoy
+              designing REST APIs, working with relational databases and turning
+              ideas into well-structured backend systems. I'm continuously
+              improving my skills in software architecture, testing and modern
+              development practices.
+            </p>
+          </div>
+
+          <div class="buttons-container">
+            <a class="get-button" href="#contact">→ get in touch</a>
+
+            <a class="projects-button" href="#projects"> $ ls /projects </a>
+
+            <a
+              href="https://github.com/BenjiiD3v"
+              class="social-button"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="GitHub"
+            >
+              <i class="fa-brands fa-github"></i>
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/benjamin-raul-reyes-1166b8257/"
+              class="social-button"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn"
+            >
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-image">
+          <div class="terminal">
+            <div class="terminal-title">
+              <div class="terminal-dots">
+                <span></span>
+                <span></span>
+                <span class="active"></span>
+              </div>
+
+              <span>~/about-me.shell</span>
+            </div>
+
+            <div class="terminal-divider"></div>
+
+            <div class="terminal-content">
+              <p><span class="command">benjii@dev:~$</span> whoami</p>
+
+              <p class="output">Benjamin Reyes</p>
+
+              <p><span class="command">benjii@dev:~$</span> nano skills.txt</p>
+
+              <p class="output">
+                Java<br />
+                Spring Boot<br />
+                Spring Security<br />
+                Spring Data JPA<br />
+                Hibernate<br />
+                Maven<br />
+                PostgreSQL<br />
+                MySQL<br />
+                JUnit<br />
+                Docker<br />
+                Linux<br />
+              </p>
+
+              <p><span class="command">benjii@dev:~$</span> status</p>
+
+              <p class="output">Available for work - Get in touch</p>
+
+              <p>
+                <span class="command">benjii@dev:~$</span>
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section id="skills">
+        <div class="skills-title">
+          <div class="skills-title-top">
+            <div class="skills-title-top-left">
+              <span>02</span>
+              <span>TECHNICAL ARSENAL</span>
+            </div>
+
+            <div class="skills-title-top-right">
+              <span>~/skills/</span>
+            </div>
+          </div>
+
+          <h2>Skills</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card">
+            <i class="devicon-java-plain"></i>
+            <span>Java</span>
+          </div>
+
+          <div class="skill-card spring-boot">
+            <img src="images/spring-boot-icon.svg" alt="" />
+            <span>Spring Boot</span>
+          </div>
+
+          <div class="skill-card spring-security">
+            <img src="images/spring-security-icon.svg" alt="" />
+            <span>Spring Security</span>
+          </div>
+
+          <div class="skill-card spring-data">
+            <img src="images/spring-data-icon.svg" alt="" />
+            <span>Spring Data JPA</span>
+          </div>
+
+          <div class="skill-card">
+            <i class="devicon-hibernate-plain"></i>
+            <span>Hibernate</span>
+          </div>
+
+          <div class="skill-card">
+            <i class="devicon-maven-plain"></i>
+            <span>Maven</span>
+          </div>
+
+          <div class="skill-card">
+            <i class="devicon-postgresql-plain"></i>
+            <span>PostgreSQL</span>
+          </div>
+
+          <div class="skill-card">
+            <i class="devicon-mysql-original"></i>
+            <span>MySQL</span>
+          </div>
+
+          <div class="skill-card">
+            <i class="devicon-junit-plain"></i>
+            <span>JUnit</span>
+          </div>
+
+          <div class="skill-card">
+            <i class="devicon-docker-plain"></i>
+            <span>Docker</span>
+          </div>
+
+          <div class="skill-card">
+            <i class="devicon-linux-plain"></i>
+            <span>Linux</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section id="projects">
+        <div class="projects-title">
+          <div class="projects-title-top">
+            <div class="projects-title-top-left">
+              <span>03</span>
+              <span>FEATURED WORK</span>
+            </div>
+            <div class="projects-title-top-right">
+              <span>~/projects/featured/</span>
+              <span id="projects-counter">3 of 6 visible</span>
+            </div>
+          </div>
+          <h2>Projects</h2>
+        </div>
+        <div class="projects-cards">
+          <article class="projects-card">
+            <span class="projects-card-number">[01]</span>
+            <h3>ACADEMIC MANAGEMENT SYSTEM</h3>
+            <span class="projects-card-date">2026 - Freelance</span>
+            <p>
+              Internal platform for managing students, grades, and school
+              documentation. Supports enrollment, grade entry, and the
+              generation of report cards and academic records based on
+              administrator and staff roles.
+            </p>
+            <div class="project-technologies">
+              <span>Java ·</span>
+              <span>Spring Boot ·</span>
+              <span>Spring Security ·</span>
+              <span>Spring Data JPA ·</span>
+              <span>MySQL ·</span>
+              <span>Thymeleaf</span>
+            </div>
+          </article>
+          <article class="projects-card">
+            <span class="projects-card-number">[02]</span>
+            <h3>PRICING PROGRAM CRM</h3>
+            <span class="projects-card-date">2024 - Freelance</span>
+            <p>
+              Centralizes client management, quotations, and price calculations
+              for metal construction projects, streamlining commercial processes
+              and improving opportunity tracking.
+            </p>
+            <div class="project-technologies">
+              <span>Java ·</span>
+              <span>Spring Boot ·</span>
+              <span>Spring Security ·</span>
+              <span>Spring Data JPA ·</span>
+              <span>PostgreSQL ·</span>
+              <span>Thymeleaf</span>
+            </div>
+          </article>
+          <article class="projects-card">
+            <span class="projects-card-number">[03]</span>
+            <h3>LAB GENETICS</h3>
+            <span class="projects-card-date">2023 - Freelance</span>
+            <p>
+              Web-based system for managing laboratory biological samples.
+              Includes online payments and route planning through Google Maps
+              integration.
+            </p>
+            <div class="project-technologies">
+              <span>Java ·</span>
+              <span>Spring Boot ·</span>
+              <span>Spring Data JPA ·</span>
+              <span>PostgreSQL ·</span>
+              <span>Mercado Pago API ·</span>
+              <span>Google Maps API</span>
+            </div>
+          </article>
+          <article class="projects-card">
+            <span class="projects-card-number">[04]</span>
+            <h3>SICOAIN</h3>
+            <span class="projects-card-date">2023 - Freelance</span>
+            <p>
+              Workplace health and safety management system for recording,
+              monitoring, and following up on occupational accidents and
+              incidents.
+            </p>
+            <div class="project-technologies">
+              <span>Java ·</span>
+              <span>Spring Boot ·</span>
+              <span>Spring Security ·</span>
+              <span>Hibernate ·</span>
+              <span>PostgreSQL ·</span>
+              <span>Javascript</span>
+            </div>
+          </article>
+          <article class="projects-card">
+            <span class="projects-card-number">[05]</span>
+            <h3>HOPE TRADE</h3>
+            <span class="projects-card-date">2022 - Freelance</span>
+            <p>
+              Web platform that allows users to register, sign in, donate, and
+              exchange products. Includes role-based access control and advanced
+              security features.
+            </p>
+            <div class="project-technologies">
+              <span>Java ·</span>
+              <span>Spring Boot ·</span>
+              <span>Spring Security ·</span>
+              <span>Spring Data JPA ·</span>
+              <span>PostgreSQL ·</span>
+              <span>Thymeleaf</span>
+            </div>
+          </article>
+          <article class="projects-card">
+            <span class="projects-card-number">[06]</span>
+            <h3>LIBRARY MANAGEMENT SYSTEM</h3>
+            <span class="projects-card-date">2021 - Freelance</span>
+            <p>
+              Role-based system for managing books, stock, loans, and users.
+              Includes separate permissions for members, librarians, and
+              administrators.
+            </p>
+            <div class="project-technologies">
+              <span>Java ·</span>
+              <span>Spring Boot ·</span>
+              <span>Spring Security ·</span>
+              <span>Spring Data JPA ·</span>
+              <span>MySQL ·</span>
+              <span>Thymeleaf</span>
+            </div>
+          </article>
+        </div>
+        <div class="projects-button-container">
+          <div>
+            <span>$ </span>
+            <span>ls -al /projects</span>
+            <span> // list all projects</span>
+          </div>
+          <button
+            class="show-projects-button"
+            type="button"
+            aria-expanded="false"
+          >
+            $ view all
+          </button>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact">
+        <div class="contact-title">
+          <div class="contact-title-top">
+            <div class="contact-title-top-left">
+              <span>04</span>
+              <span>GET IN TOUCH</span>
+            </div>
+
+            <div class="contact-title-top-right">
+              <span>~/contact/</span>
+              <span>replies in &lt; 24h</span>
+            </div>
+          </div>
+
+          <h2>Let's build something</h2>
+        </div>
+        <div class="contact-bottom">
+          <div class="contact-text">
+            <div class="contact-info-card">
+              <div class="cli-header">
+                <span class="command">$ cat contact_info.json</span>
+              </div>
+              <div class="cli-body">
+                <p><span>"location":</span> "Argentina (UTC-3)"</p>
+                <p><span>"role":</span> "Java Backend Developer"</p>
+                <p><span>"status":</span> "Open to work & freelance"</p>
+                <p>
+                  <span>"focus":</span> "REST APIs, Architecture &
+                  Microservices"
+                </p>
+                <p>
+                  <span>"preferred_stack":</span> ["Java", "Spring
+                  Boot","PostgreSQL"]
+                </p>
+              </div>
+            </div>
+
+            <div class="contact-methods">
+              <p class="section-desc">
+                Feel free to reach out if you have an open position, need
+                backend architecture consultation, or want to discuss a software
+                project.
+              </p>
+              <div class="contact-text-socialmedia">
+                <a
+                  href="mailto:benjamin.raul.reyes@gmail.com"
+                  class="direct-mail-btn"
+                >
+                  <i class="fa-regular fa-envelope"></i> Email
+                </a>
+                <a href="https://github.com/BenjiiD3v"
+                  ><i class="fa-brands fa-github"></i> Github
+                </a>
+                <a
+                  href="https://www.linkedin.com/in/benjamin-raul-reyes-1166b8257/"
+                  ><i class="fa-brands fa-linkedin-in"></i> Linkedin
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="contact-form">
+            <form action="https://formspree.io/f/xoeawkov" method="POST">
+              <div class="nameSec">
+                <div class="nameSec-top">
+                  <label for="name"> NAME <span>*</span> </label>
+                </div>
+
+                <input id="name" type="text" name="name" required />
+              </div>
+
+              <div class="emailSec">
+                <div class="emailSec-top">
+                  <label for="email"> EMAIL <span>*</span> </label>
+                </div>
+
+                <input id="email" type="email" name="email" required />
+              </div>
+
+              <div class="messageSec">
+                <div class="messageSec-top">
+                  <label for="message"> MESSAGE <span>*</span> </label>
+                </div>
+
+                <textarea id="message" name="message" required></textarea>
+              </div>
+
+              <div class="button-container">
+                <button type="submit">→ send message</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- FOOTER -->
+      <footer>
+        <div class="copy">
+          <span>© 2026 Benjamin Reyes. All rights reserved</span>
+        </div>
+      </footer>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
