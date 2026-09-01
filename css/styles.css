@@ -371,6 +371,7 @@ header {
 
 .hero-image {
   width: 50%;
+   height: 80%;
   display: flex;
   justify-content: center;
 }
